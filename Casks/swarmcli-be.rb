@@ -5,7 +5,7 @@ cask "swarmcli-be" do
   name "swarmcli-be"
   desc "Docker Swarm TUI management tool (retired: install swarmcli)"
   homepage "https://swarmcli.io"
-  version "2.5.0"
+  version "2.6.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -15,17 +15,17 @@ cask "swarmcli-be" do
 
   on_macos do
     url "https://github.com/Eldara-Tech/swarmcli/releases/download/v#{version}/swarmcli_Darwin_all.tar.gz"
-    sha256 "e7a14c75473bb8c0a56f002551c2f872051714deff8cf5304fff465e8377d989"
+    sha256 "05980dc39f08cbcf23fee7795dca22c73c29e9110fddcbfed67280f71fa2475c"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Eldara-Tech/swarmcli/releases/download/v#{version}/swarmcli_Linux_x86_64.tar.gz"
-      sha256 "4c1043772424991634b707b72c28e3f926cd47824e3e550f1f535950688ead4f"
+      sha256 "5dd643a0c6e12a4d5691cbe577fb09d5a01616493a6cf447422140f94ff55bff"
     end
     on_arm do
       url "https://github.com/Eldara-Tech/swarmcli/releases/download/v#{version}/swarmcli_Linux_arm64.tar.gz"
-      sha256 "6c6da6075cdfb01e6710123e57daabb8ceecbd6ba28f065bff2f22540cfaef93"
+      sha256 "990bb48f10fe46b5751d55e9f49a911dec672dc812097a2453fedd61278cce75"
     end
   end
 
